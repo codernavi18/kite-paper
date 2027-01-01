@@ -1,5 +1,13 @@
 # Kite Paper
 
+| Home | Holdings |
+| :---: | :---: |
+| ![Home](screenshots/screenshot1.jpg) | ![Holdings](screenshots/screenshot2.jpg) |
+
+| Funds | Progress |
+| :---: | :---: |
+| ![Funds](screenshots/screenshot3.jpg) | ![Orders](screenshots/screenshot4.jpg) |
+
 A standalone terminal for paper trading NSE/BSE cash equities. Portfolio, cash,
 fills, orders, alerts, and history are stored in a local SQLite database. The
 market adapter invokes only three **read** commands on a separate, source-built
